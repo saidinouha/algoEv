@@ -15,25 +15,25 @@ Sortie du programme sous PyCharm (`exit code 0`). Elle est présentée en 4 capt
  
 ### Capture 1 : configuration a) (α=1, β=1)
  
-![Capture 1 : config a](TDACO/screenshot/capture1_config_a.png)
+![Capture 1 : config a](screenshot/capture1_config_a.png)
  
 La probabilité de départ depuis A est `B=0.339, C=0.4068, D=0.2542`. À l'itération 2, `P(L=20)=0.370`, soit un léger gain par rapport à l'itération 1 (0.350). Les phéromones augmentent sur les arêtes AC et BD.
  
 ### Capture 2 : configuration b) (α=1, β=5)
  
-![Capture 2 : config b](TDACO/screenshot/capture2_config_b.png)
+![Capture 2 : config b](screenshot/capture2_config_b.png)
  
 La probabilité de départ est `B=0.2684, C=0.6679, D=0.0637` : les fourmis sont gloutonnes. `P(L=21)` passe de 0.551 à 0.635 tandis que `P(L=20)` baisse de 0.299 à 0.264. Les phéromones se concentrent sur AC et BD (≈ 7,6 pour ρ=10⁻³).
  
 ### Capture 3 : configuration c) (α=5, β=1)
  
-![Capture 3 : config c](TDACO/screenshot/capture3_config_c.png)
+![Capture 3 : config c](screenshot/capture3_config_c.png)
  
 À l'itération 1, les résultats sont identiques à ceux de a), car τ est uniforme. À l'itération 2, `P(L=20)` monte à 0.437 (0.439 pour ρ=10⁻¹) et `P(L=23)` tombe à 0.146 : l'effet de α se voit seulement à partir de l'itération 2.
  
 ### Capture 4 : mode simulé (graine = 1)
  
-![Capture 4 : mode simulé](TDACO/screenshot/capture4_mode_simule.png)
+![Capture 4 : mode simulé](screenshot/capture4_mode_simule.png)
  
 Le tirage aléatoire des fourmis trouve le tour optimal (L=20) dans 7 cas sur 9. Pour la config a) avec ρ=0.1 et la config b) avec ρ=0.01, le meilleur tour trouvé est de longueur 21. Ce résultat dépend de la graine.
  
@@ -164,7 +164,7 @@ Dans le cours, Δτ = Q / L_k , où L_k est un coût à minimiser. Ici on maximi
 
 ## Résultats d'exécution
 
-![img.png](TDACO/screenshot/img.png)
+![img.png](screenshot/img.png)
 
 ### Influence de Q (taux de succès sur 300 exécutions, optimum = 13 crédits)
 
