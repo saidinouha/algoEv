@@ -10,7 +10,8 @@
 ## Structure du dépôt
 
 * **[TD2](TD2)** 
-* **[TD3](./td3/)**
-* **[TD4](./td4/)**
+* **[TD3](./TD3/)**
+* **[TD4](./TD4/)**
+* **[TDACO](./TDACO/)**
 * **[probleme-cedule](./probleme-cedule/)** 
 * **[DS](./ds/)** 
