@@ -13,6 +13,7 @@ Pour les données fournies dans le sujet, une solution optimale permet d'obtenir
 
 52 unités de coût
 
+
 ![screenshot](screenshots/ex1.png)
 
 
@@ -45,10 +46,13 @@ Deux métaheuristiques sont appliquées au problème :
 
 Pour le recuit simulé, le problème est étudié avec **cinq itérations** et une température décroissante.
 
-![screenshot](TD2/screenshots/ex3_1.png)
+![screenshot](screenshots/ex3_1.png)
+
 ...
-![screenshot](TD2/screenshots/ex3_2.png)
-![screenshot](TD2/screenshots/ex3_3.png)
+
+![screenshot](screenshots/ex3_2.png)
+
+![screenshot](screenshots/ex3_3.png)
 
 ### Hypothèses
 
